@@ -1,0 +1,16 @@
+youtube:
+  # API Key (snapshot público) or oauth credentials path (for analytics timeseries)
+  api_key: YOUR_API_KEY_HERE
+  oauth_credentials_path: configs/oauth_client_secret.json
+  channel_id: YOUR_CHANNEL_ID
+
+  date_range:
+    start: 2025-01-01
+    end: 2025-07-31
+
+pipeline:
+  data_dir: data/
+  raw_filename: raw_metrics.csv
+  processed_filename: processed_metrics.csv
+  model_dir: models/
+  model_filename: churn_model.joblib

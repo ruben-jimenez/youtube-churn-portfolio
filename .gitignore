@@ -1,0 +1,11 @@
+__pycache__/
+.env
+configs/config.yml
+configs/oauth_client_secret.json
+data/
+models/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.venv/
+.DS_Store
